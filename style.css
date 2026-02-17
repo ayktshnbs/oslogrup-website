@@ -25,6 +25,7 @@ header {
 
 header h1 {
     display: inline-block;
+    font-size: 1.8rem;
 }
 
 nav {
@@ -47,16 +48,18 @@ nav a:hover {
 .hero {
     background: #00205B; /* Mavi zemin */
     color: #FFFFFF;
-    padding: 60px 0;
+    padding: 60px 20px;
     text-align: center;
 }
 
 .hero h2 {
     margin-bottom: 10px;
+    font-size: 2rem;
 }
 
 .hero p {
     margin-bottom: 20px;
+    font-size: 1.1rem;
 }
 
 .btn {
@@ -76,7 +79,7 @@ nav a:hover {
 
 /* Services */
 .services {
-    padding: 40px 0;
+    padding: 40px 20px;
     text-align: center;
 }
 
@@ -91,14 +94,19 @@ nav a:hover {
     background: #FFFFFF;
     padding: 20px;
     border-radius: 8px;
-    width: 250px;
+    width: 300px;
     border: 2px solid #BA0C2F;
     color: #00205B;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
 }
 
 /* About & Contact */
 .about, .contact {
-    padding: 40px 0;
+    padding: 40px 20px;
 }
 
 /* Contact Form */
@@ -111,6 +119,7 @@ form {
 
 form label {
     margin-bottom: 5px;
+    font-weight: bold;
 }
 
 form input, form textarea {
@@ -118,17 +127,26 @@ form input, form textarea {
     padding: 10px;
     border: 1px solid #ccc;
     border-radius: 5px;
+    font-size: 1rem;
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 100px;
 }
 
 form button {
     width: 150px;
     align-self: center;
+    padding: 10px;
+    font-size: 1rem;
 }
 
 /* Contact Info */
 .contact-info {
     text-align: center;
     margin-top: 20px;
+    font-size: 1rem;
 }
 
 /* Footer */
@@ -136,20 +154,61 @@ footer {
     background: #BA0C2F;
     color: #FFFFFF;
     text-align: center;
-    padding: 15px 0;
+    padding: 20px 10px;
     margin-top: 40px;
 }
 
 /* Responsive */
-@media(max-width:768px){
+@media (max-width: 1024px) {
+    .service-cards {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
     nav {
         float: none;
         text-align: center;
         margin-top: 10px;
     }
 
-    .service-cards {
-        flex-direction: column;
-        align-items: center;
+    nav a {
+        display: inline-block;
+        margin: 10px 15px;
+    }
+
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    form {
+        width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero h2 {
+        font-size: 1.5rem;
+    }
+
+    .hero p {
+        font-size: 0.95rem;
+    }
+
+    form button {
+        width: 100%;
     }
 }
