@@ -155,8 +155,42 @@ footer {
     color: #FFFFFF;
     text-align: center;
     padding: 20px 10px;
-    margin-top: 40px;
+    margin-top: 140px;
 }
+/* POPUP ARKA PLAN */
+.popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+/* POPUP KUTU */
+.popup-content {
+    background: #FFFFFF;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+    animation: popupFade 0.3s ease;
+}
+
+/* Animasyon */
+@keyframes popupFade {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
 
 /* Responsive */
 @media (max-width: 1024px) {

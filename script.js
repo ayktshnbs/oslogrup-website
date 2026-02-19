@@ -1,19 +1,22 @@
-document.addEventListener("DOMContentLoaded", () => {
-    const btns = document.querySelectorAll(".btn");
-    btns.forEach(btn => {
-        btn.addEventListener("click", () => {
-            alert("Yönlendiriliyorsunuz!");
-        });
-    });
+document.addEventListener("DOMContentLoaded", function () {
 
     const form = document.getElementById("contactForm");
+    const popup = document.getElementById("successPopup");
+    const closeBtn = document.getElementById("closePopup");
+
     if (form) {
-        form.addEventListener("submit", (e) => {
+        form.addEventListener("submit", function (e) {
             e.preventDefault();
-            alert("Mesajınız gönderildi! Teşekkürler.");
+
+            popup.style.display = "flex";
             form.reset();
         });
     }
+
+    if (closeBtn) {
+        closeBtn.addEventListener("click", function () {
+            popup.style.display = "none";
+        });
+    }
+
 });
-
-
